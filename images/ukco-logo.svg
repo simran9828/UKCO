@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 390" role="img" aria-labelledby="title">
+  <title id="title">UKCO Urban Kalari Co — The OG Desi Legend</title>
+  <g font-family="Arial Black, Impact, sans-serif" font-weight="900" text-anchor="middle">
+    <text x="340" y="205" font-size="248" letter-spacing="-12" fill="#00652b">UK</text>
+    <text x="693" y="205" font-size="248" letter-spacing="-12" fill="#ed1c24">CO</text>
+    <rect x="92" y="222" width="816" height="82" rx="41" fill="#00652b"/>
+    <text x="500" y="282" font-size="57" letter-spacing="2" fill="#fff">URBAN KALARI CO</text>
+    <text x="499" y="374" font-family="Brush Script MT, Segoe Script, cursive" font-size="87" font-style="italic" font-weight="700" fill="#00652b">The <tspan fill="#ed1c24">OG</tspan> Desi Legend</text>
+  </g>
+</svg>
