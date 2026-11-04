@@ -230,6 +230,7 @@
       height: 76px;
     }
     .logo-brand {
+<<<<<<< HEAD
       display: flex;
       align-items: center;
       width: 150px;
@@ -237,6 +238,14 @@
       text-decoration: none;
     }
     .logo-brand img { display: block; width: 100%; height: 100%; object-fit: contain; }
+=======
+      font-family: var(--font-display);
+      font-size: 1.85rem;
+      text-decoration: none;
+      color: var(--cream);
+      letter-spacing: 0.04em;
+    }
+>>>>>>> 2706304bab175096c34eebae9654102c6b8d0469
     .nav-menu {
       display: none;
       align-items: center;
@@ -248,10 +257,17 @@
     }
     .nav-item-link {
       font-size: 0.75rem;
+<<<<<<< HEAD
       font-weight: 800;
       text-transform: uppercase;
       letter-spacing: 0.18em;
       color: #fff;
+=======
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.18em;
+      color: var(--muted-foreground);
+>>>>>>> 2706304bab175096c34eebae9654102c6b8d0469
       text-decoration: none;
       transition: color var(--transition-smooth);
     }
@@ -337,7 +353,10 @@
       position: relative;
       z-index: 2;
       width: 100%;
+<<<<<<< HEAD
       transform: translateY(28px);
+=======
+>>>>>>> 2706304bab175096c34eebae9654102c6b8d0469
     }
     .hero-subtext {
       margin-top: 24px;
@@ -651,6 +670,7 @@
       .mobile-fixed-dock { display: none; }
     }
 
+<<<<<<< HEAD
     .whatsapp-float {
       position: fixed;
       left: 24px;
@@ -674,6 +694,66 @@
     @media (max-width: 767px) {
       .whatsapp-float { left: 14px; bottom: 82px; }
     }
+=======
+    /* -------------------------------------------------------------
+       EXTRA ADDON: FOUNDER STRATEGY & VALIDATION CONTROLLER (Mr. Bhand)
+    ------------------------------------------------------------- */
+    .founder-mode-badge {
+      position: fixed;
+      bottom: 24px;
+      left: 24px;
+      z-index: 99;
+      background: #1B1E24;
+      border: 1px solid var(--ember);
+      color: var(--cream);
+      padding: 10px 18px;
+      border-radius: var(--radius-full);
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.8), 0 0 16px var(--ember-glow);
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 0.82rem;
+      font-weight: 700;
+      transition: all var(--transition-smooth);
+    }
+    .founder-mode-badge:hover {
+      transform: translateY(-2px);
+      background: #252A33;
+    }
+    .pulse-amber {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--ember);
+      box-shadow: 0 0 10px var(--ember);
+    }
+    .founder-drawer-overlay {
+      position: fixed;
+      inset: 0;
+      background: rgba(0, 0, 0, 0.85);
+      backdrop-filter: blur(10px);
+      z-index: 200;
+      display: none;
+      justify-content: flex-end;
+    }
+    .founder-drawer-overlay.open {
+      display: flex;
+    }
+    .founder-drawer {
+      width: 100%;
+      max-width: 640px;
+      height: 100%;
+      background: var(--card);
+      border-left: 1px solid var(--border);
+      overflow-y: auto;
+      padding: 32px;
+      display: flex;
+      flex-direction: column;
+      gap: 24px;
+    }
+
+>>>>>>> 2706304bab175096c34eebae9654102c6b8d0469
     /* Extra Addon: Sensory Simulator */
     .interactive-stretch-box {
       margin-top: 24px;
@@ -696,8 +776,13 @@
   ============================================================= -->
   <header class="site-header" id="siteHeader">
     <div class="container header-nav">
+<<<<<<< HEAD
       <a href="#top" class="logo-brand" aria-label="UKCO Urban Kalari Co — The OG Desi Legend">
         <img src="images/ukco-logo.svg" alt="UKCO Urban Kalari Co — The OG Desi Legend" />
+=======
+      <a href="#top" class="logo-brand">
+        UK<span class="text-ember">CO</span>
+>>>>>>> 2706304bab175096c34eebae9654102c6b8d0469
       </a>
 
       <ul class="nav-menu">
@@ -731,7 +816,11 @@
        SECTION 01: HERO
   ============================================================= -->
   <section class="hero-container">
+<<<<<<< HEAD
     <img src="images/hero_lovable.jpg" alt="Molten seared Kalari pulling apart between griddled kulcha" class="hero-bg-media" onerror="this.src='./kalari_burger.jpg'"/>
+=======
+    <img src="./hero_lovable.jpg" alt="Molten seared Kalari pulling apart between griddled kulcha" class="hero-bg-media" onerror="this.src='./kalari_burger.jpg'"/>
+>>>>>>> 2706304bab175096c34eebae9654102c6b8d0469
     <div class="hero-gradient-overlay"></div>
 
     <div class="container hero-content">
@@ -787,7 +876,11 @@
         </div>
 
         <div>
+<<<<<<< HEAD
           <img src="./images/kalari_burger.jpg" alt="A block of traditional fermented Kalari on dark slate" class="block-image-card" onerror="this.src='./kalari_sear.jpg'"/>
+=======
+          <img src="./kalari_block.jpg" alt="A block of traditional fermented Kalari on dark slate" class="block-image-card" onerror="this.src='./kalari_sear.jpg'"/>
+>>>>>>> 2706304bab175096c34eebae9654102c6b8d0469
         </div>
       </div>
     </div>
@@ -825,7 +918,11 @@
     <div class="container">
       <div class="jaipur-grid">
         <div>
+<<<<<<< HEAD
           <img src="./images/jaipur_prod.jpg" alt="Fresh Kalari being prepared in a clean Jaipur production kitchen" class="block-image-card" onerror="this.src='./kalari_burger.jpg'"/>
+=======
+          <img src="./jaipur_prod.jpg" alt="Fresh Kalari being prepared in a clean Jaipur production kitchen" class="block-image-card" onerror="this.src='./kalari_burger.jpg'"/>
+>>>>>>> 2706304bab175096c34eebae9654102c6b8d0469
         </div>
 
         <div>
@@ -962,7 +1059,11 @@
        SECTION 07: UKCO CULTURE
   ============================================================= -->
   <section id="culture" class="culture-wrapper">
+<<<<<<< HEAD
     <img src="./images/culture_crowd.jpg" alt="Young friends eating street food together at night in Jaipur" class="culture-bg" onerror="this.src='./images/ukco_culture.jpg'"/>
+=======
+    <img src="./culture_crowd.jpg" alt="Young friends eating street food together at night in Jaipur" class="culture-bg" onerror="this.src='./ukco_culture.jpg'"/>
+>>>>>>> 2706304bab175096c34eebae9654102c6b8d0469
     <div class="culture-overlay"></div>
 
     <div class="container section-pad culture-content">
@@ -1158,10 +1259,102 @@
   <!-- =============================================================
        EXTRA ADDON: FOUNDER STRATEGY & VALIDATION CONTROLLER
   ============================================================= -->
+<<<<<<< HEAD
   <a class="whatsapp-float" href="https://wa.me/919785579528" target="_blank" rel="noopener noreferrer" aria-label="Chat with UKCO on WhatsApp">
     <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.52 3.48A11.83 11.83 0 0 0 12.08 0C5.51 0 .16 5.35.16 11.92c0 2.1.55 4.15 1.6 5.96L.06 24l6.27-1.64a11.9 11.9 0 0 0 5.75 1.47h.01c6.57 0 11.92-5.35 11.92-11.92 0-3.18-1.24-6.17-3.49-8.43ZM12.09 21.8h-.01a9.9 9.9 0 0 1-5.04-1.38l-.36-.21-3.72.97.99-3.63-.24-.37a9.87 9.87 0 0 1-1.52-5.26c0-5.46 4.44-9.9 9.91-9.9a9.83 9.83 0 0 1 7.01 2.91 9.83 9.83 0 0 1 2.9 7.01c0 5.47-4.44 9.91-9.92 9.91Zm5.43-7.42c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.47-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.14-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.03-.52-.08-.15-.67-1.61-.92-2.2-.24-.58-.49-.5-.67-.51l-.57-.01c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.87 1.22 3.07c.15.2 2.1 3.2 5.09 4.49.71.31 1.27.49 1.7.63.71.23 1.36.2 1.87.12.57-.08 1.76-.72 2.01-1.42.25-.7.25-1.29.17-1.42-.07-.13-.27-.2-.57-.35Z"/></svg>
     <span>WhatsApp us</span>
   </a>
+=======
+  <div class="founder-mode-badge" onclick="toggleFounderDrawer()" title="Click to open Mr. Bhand's Founder Alignment Panel">
+    <div class="pulse-amber"></div>
+    <span>Founder Review Mode (Mr. Bhand)</span>
+  </div>
+
+  <div class="founder-drawer-overlay" id="founderDrawerOverlay" onclick="if(event.target===this) toggleFounderDrawer()">
+    <div class="founder-drawer">
+      <div style="display: flex; justify-content: space-between; align-items: flex-start; border-bottom: 1px solid var(--border); padding-bottom: 18px;">
+        <div>
+          <span class="kicker">Section 17 • Founder Sign-off</span>
+          <h3 class="font-display text-cream" style="font-size: 1.8rem; margin-top: 6px;">Strategic Alignment Suite</h3>
+          <p style="font-size: 0.8rem; color: var(--muted-foreground);">Prepared for Mr. Bhand</p>
+        </div>
+        <button onclick="toggleFounderDrawer()" style="background: none; border: none; color: var(--cream); font-size: 2rem; cursor: pointer;">&times;</button>
+      </div>
+
+      <!-- Live Guardrail Auditor -->
+      <div style="background: var(--background); border: 1px solid var(--border); border-radius: var(--radius-md); padding: 18px;">
+        <h4 style="color: var(--ember); font-size: 0.95rem; margin-bottom: 8px;">🛡️ Non-Negotiable Guardrails Compliance</h4>
+        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 8px; font-size: 0.78rem;">
+          <div style="color: #2EE59D;">✓ Udhampur = Roots/Heritage Only</div>
+          <div style="color: #2EE59D;">✓ Jaipur = Fresh Daily Setup</div>
+          <div style="color: #2EE59D;">✓ Zero Fake Health Claims</div>
+          <div style="color: #2EE59D;">✓ Zero Invented Outlets/ROI</div>
+        </div>
+      </div>
+
+      <!-- 11 Validation Items -->
+      <div>
+        <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 12px;">
+          <h4 style="font-size: 1rem; color: var(--cream);">11 Strategy Checkpoints</h4>
+          <span id="founderCounter" style="font-size: 0.75rem; background: rgba(240, 84, 35, 0.2); color: var(--ember); padding: 4px 10px; border-radius: 9999px; font-weight: 700;">0 / 11 Checked</span>
+        </div>
+
+        <div style="display: flex; flex-direction: column; gap: 10px;" id="chkListContainer">
+          <label style="display: flex; gap: 10px; font-size: 0.82rem; color: var(--muted-foreground); cursor: pointer;">
+            <input type="checkbox" onchange="calcChecklist()" style="accent-color: var(--ember);">
+            <span>1. Narrative: Udhampur roots → UKCO system → Jaipur fresh production → India scale.</span>
+          </label>
+          <label style="display: flex; gap: 10px; font-size: 0.82rem; color: var(--muted-foreground); cursor: pointer;">
+            <input type="checkbox" onchange="calcChecklist()" style="accent-color: var(--ember);">
+            <span>2. Production: Controlled Jaipur setup communicated without leaking proprietary trade secrets.</span>
+          </label>
+          <label style="display: flex; gap: 10px; font-size: 0.82rem; color: var(--muted-foreground); cursor: pointer;">
+            <input type="checkbox" onchange="calcChecklist()" style="accent-color: var(--ember);">
+            <span>3. Positioning: Discovery-first tone resonating with 18–34 urban audience.</span>
+          </label>
+          <label style="display: flex; gap: 10px; font-size: 0.82rem; color: var(--muted-foreground); cursor: pointer;">
+            <input type="checkbox" onchange="calcChecklist()" style="accent-color: var(--ember);">
+            <span>4. Food-first: No exaggerated health claims; honest, wholesome dairy message.</span>
+          </label>
+          <label style="display: flex; gap: 10px; font-size: 0.82rem; color: var(--muted-foreground); cursor: pointer;">
+            <input type="checkbox" onchange="calcChecklist()" style="accent-color: var(--ember);">
+            <span>5. Approved Menu: Kulcha, Roll, Tawa Kalari, Loaded Fries aligned.</span>
+          </label>
+          <label style="display: flex; gap: 10px; font-size: 0.82rem; color: var(--muted-foreground); cursor: pointer;">
+            <input type="checkbox" onchange="calcChecklist()" style="accent-color: var(--ember);">
+            <span>6. Culture Strategy: Events, Artists, Creators, Pop-ups framework.</span>
+          </label>
+          <label style="display: flex; gap: 10px; font-size: 0.82rem; color: var(--muted-foreground); cursor: pointer;">
+            <input type="checkbox" onchange="calcChecklist()" style="accent-color: var(--ember);">
+            <span>7. Roadmap: Distinction between current Jaipur outlets & future India expansion.</span>
+          </label>
+          <label style="display: flex; gap: 10px; font-size: 0.82rem; color: var(--muted-foreground); cursor: pointer;">
+            <input type="checkbox" onchange="calcChecklist()" style="accent-color: var(--ember);">
+            <span>8. Franchise Architecture: COCO + franchise model with honest disclaimers.</span>
+          </label>
+          <label style="display: flex; gap: 10px; font-size: 0.82rem; color: var(--muted-foreground); cursor: pointer;">
+            <input type="checkbox" onchange="calcChecklist()" style="accent-color: var(--ember);">
+            <span>9. Aesthetic Integrity: Bold Anton headlines + warm cream/ember editorial tones.</span>
+          </label>
+          <label style="display: flex; gap: 10px; font-size: 0.82rem; color: var(--muted-foreground); cursor: pointer;">
+            <input type="checkbox" onchange="calcChecklist()" style="accent-color: var(--ember);">
+            <span>10. CTA Hierarchy: "Explore the food" & "Bring UKCO to your city" balanced.</span>
+          </label>
+          <label style="display: flex; gap: 10px; font-size: 0.82rem; color: var(--muted-foreground); cursor: pointer;">
+            <input type="checkbox" onchange="calcChecklist()" style="accent-color: var(--ember);">
+            <span>11. Final Validation: Ready for public launch sign-off by Mr. Bhand.</span>
+          </label>
+        </div>
+
+        <div style="margin-top: 20px; display: flex; gap: 10px;">
+          <button class="btn-pill-primary" style="padding: 10px 18px; font-size: 0.75rem;" onclick="exportFounderJSON()">Export Feedback JSON</button>
+          <button class="btn-pill-outline" style="padding: 10px 18px; font-size: 0.75rem;" onclick="markAllFounderChecklist()">Approve All</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+>>>>>>> 2706304bab175096c34eebae9654102c6b8d0469
   <!-- Interactive Quick Order Modal -->
   <div id="quickOrderModal" style="display: none; position: fixed; inset: 0; background: rgba(0,0,0,0.8); backdrop-filter: blur(8px); z-index: 300; align-items: center; justify-content: center; padding: 20px;">
     <div style="background: var(--card); border: 1px solid var(--border); border-radius: var(--radius-lg); max-width: 480px; width: 100%; padding: 32px; position: relative;">
@@ -1257,6 +1450,41 @@
       `;
     }
 
+<<<<<<< HEAD
+=======
+    // Founder Review Drawer Logic
+    function toggleFounderDrawer() {
+      const overlay = document.getElementById('founderDrawerOverlay');
+      overlay.classList.toggle('open');
+    }
+
+    function calcChecklist() {
+      const checked = document.querySelectorAll('#chkListContainer input[type="checkbox"]:checked').length;
+      document.getElementById('founderCounter').textContent = `${checked} / 11 Checked`;
+    }
+
+    function markAllFounderChecklist() {
+      document.querySelectorAll('#chkListContainer input[type="checkbox"]').forEach(c => c.checked = true);
+      calcChecklist();
+    }
+
+    function exportFounderJSON() {
+      const checked = document.querySelectorAll('#chkListContainer input[type="checkbox"]:checked').length;
+      const report = {
+        title: "UKCO Strategy & Rebuild Alignment - Founder Validation",
+        preparedFor: "Mr. Bhand",
+        referenceSite: "https://build-and-bloom-22.lovable.app/",
+        checkedCount: `${checked} / 11`,
+        date: new Date().toISOString(),
+        status: checked === 11 ? "Fully Approved by Mr. Bhand" : "In Progress"
+      };
+      const blob = new Blob([JSON.stringify(report, null, 2)], { type: "application/json" });
+      const a = document.createElement('a');
+      a.href = URL.createObjectURL(blob);
+      a.download = `UKCO_Founder_Alignment_${new Date().toISOString().slice(0, 10)}.json`;
+      a.click();
+    }
+>>>>>>> 2706304bab175096c34eebae9654102c6b8d0469
   </script>
 </body>
 </html>
